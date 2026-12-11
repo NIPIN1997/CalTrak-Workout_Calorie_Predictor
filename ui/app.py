@@ -155,5 +155,5 @@ with central_container:
                 calories_burned=round(float(y_pred.squeeze()), 2)
                 st.success(f"Estimated Calories Burned: {calories_burned} kcal")
     st.warning(
-        "**Disclaimer** CalTrak is powered by machine learning and can make mistakes when predicting calories burned during a workout session.."
+        "**Disclaimer** CalTrak is powered by machine learning and can make mistakes when predicting calories burned during a workout session."
     )
