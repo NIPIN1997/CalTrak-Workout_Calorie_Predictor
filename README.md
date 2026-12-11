@@ -29,9 +29,9 @@ An Artificial Neural Network was trained on the dataset. The model achieved a R2
 ## Saving
 The trained model, scaler and column list was saved.
 ## User Interface
-A user interface for this model was created using Streamlit.
+A user interface for this application was created using Streamlit.
 ## Docker Deployment
-The project is containerized using a root DockerFile
+The project is containerized using a root Dockerfile
 ### Build the image
 ```bash
 docker build -t caltrak .
